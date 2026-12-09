@@ -117,33 +117,43 @@ export default function HomePage() {
       {/* =========================================================================
           SECTION 1: HERO (Matches Design Book Pixel-Close + Real-World Polish)
       ========================================================================= */}
-      <section className="relative min-h-[440px] sm:min-h-[520px] lg:min-h-[560px] flex items-center overflow-hidden bg-[#0A0A0A]">
+      <section className="relative min-h-[460px] sm:min-h-[500px] lg:min-h-[540px] flex items-center overflow-hidden bg-[#0A0A0A]">
         {/* Responsive Background Images */}
-        {/* Mobile Background (Clean chicken on right with zero text) */}
-        <div className="absolute inset-0 z-0 sm:hidden">
+        {/* Mobile & Small Tablet Background (Clean chicken on right with zero text) */}
+        <div className="absolute inset-0 z-0 md:hidden">
           <Image
             src="/images/hero-mobile-bg.jpg"
             alt="Flamora Live Charcoal Grill Motihari"
             fill
             priority
             quality={95}
-            className="object-cover object-right"
+            className="object-cover object-[72%_center] sm:object-right"
             sizes="100vw"
           />
         </div>
 
-        {/* Desktop / Tablet Background */}
-        <div className="absolute inset-0 z-0 hidden sm:block">
+        {/* Desktop & Large Tablet Background */}
+        <div className="absolute inset-0 z-0 hidden md:block">
           <Image
             src="/images/hero-clean-bg.jpg"
             alt="Flamora Live Charcoal Grill Motihari"
             fill
             priority
             quality={95}
-            className="object-cover object-right lg:object-center"
+            className="object-cover object-[78%_center] lg:object-right 2xl:object-center"
             sizes="100vw"
           />
         </div>
+
+        {/* Seamless Left & Edge Gradient Scrims for Professional Framing & Text Contrast */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-r from-[#0A0A0A] via-[#0A0A0A]/80 sm:via-[#0A0A0A]/75 lg:via-[#0A0A0A]/55 to-transparent"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-t from-[#0A0A0A]/80 via-transparent to-[#0A0A0A]/40"
+        />
 
         {/* Content Container */}
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9 sm:py-12 lg:py-16 w-full">
